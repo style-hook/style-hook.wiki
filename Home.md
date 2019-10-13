@@ -15,7 +15,7 @@ or use yarn
 yarn add style-hook
 ```
 
-## a simple example### # # 
+## a simple example
 say hello world to style-hook
 ``` jsx
 import React from 'react'
