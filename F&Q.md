@@ -1,11 +1,10 @@
 ## can I add a global style
 yes, you can use the [`useGlobalStyle`](https://github.com/style-hook/style-hook/wiki/api#useglobalstyle) api,
 and it's very useful when you want different bg in the spa.
-```
 
 ## can I write my code like cssModule?
 you can use [`useModuleStyle`](https://github.com/style-hook/style-hook/wiki/api#usemodulestyle) api
-```
+
 
 ## can I set css properties from props
 yes, the template is dynamic, so you can insert any dynamic style codes.
