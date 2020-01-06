@@ -3,7 +3,7 @@ the easy way to write style
 ```jsx
 import React from 'react'
 import { useStyle } from 'style-hook'
-export default function() {
+export default function () {
   const s = useStyle `
     .red { color: red }
     .blue { color: blue }
@@ -24,7 +24,7 @@ This way is recommend to write a ui library.
 ```jsx
 import React from 'react'
 import { useModuleStyle } from 'style-hook'
-function RoutePage() {
+export default function () {
   const s = useModuleStyle `
     .red { color: red }
     .blue { color: blue }
@@ -41,7 +41,7 @@ also, you can hack useStyle to be a module style
 ```jsx
 import React from 'react'
 import { useStyle } from 'style-hook'
-function RoutePage() {
+export default function () {
   const s = {
     red: useStyle `color: red`,
     blue: useStyle `color: blue`,
@@ -60,12 +60,31 @@ it's very useful when you want different bg in the spa.
 ```jsx
 import React from 'react'
 import { useGlobalStyle } from 'style-hook'
-function RoutePage() {
+export default function () {
   useGlobalStyle `
     body { background: #f8f8f8 }
   `
   return <div>when I mount, the bg of page will be gray.</div>
 }
+```
+
+# createModuleStyle
+a way to write static css.
+```jsx
+import React from 'react'
+import { createModuleStyle } from 'style-hook'
+export default function () {
+  return (
+    <div>
+      <div className={styles.red}>red</div>
+      <div className={styles.blue}>blue</div>
+    </div>
+  )
+}
+const styles = createModuleStyle `
+  .a { color: red; }
+  .b { color: blue; }
+`
 ```
 
 # css
