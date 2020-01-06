@@ -76,8 +76,8 @@ import { createModuleStyle } from 'style-hook'
 export default function () {
   return (
     <div>
-      <div className={styles.red}>red</div>
-      <div className={styles.blue}>blue</div>
+      <div className={styles.a}>red</div>
+      <div className={styles.b}>blue</div>
     </div>
   )
 }
